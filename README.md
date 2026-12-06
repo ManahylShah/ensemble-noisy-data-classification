@@ -405,6 +405,4 @@ SVM C=1000   train: 0.889 | test: 0.749
 - Overfitting was controlled through pruning, regularization (`C`), cross-validation and ensembling.
 - Possible future work: try Random Forest and Gradient Boosting, handle class imbalance (for example with SMOTE), and test on the Bank Marketing dataset.
 
-## Tools used
 
-Python, pandas, NumPy, scikit-learn, seaborn, matplotlib, Jupyter Notebook
